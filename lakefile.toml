@@ -1,0 +1,10 @@
+name = "verify-quantum-in-lean"
+version = "0.1.0"
+defaultTargets = ["verify-quantum-in-lean"]
+
+[[lean_lib]]
+name = "VerifyQuantumInLean"
+
+[[lean_exe]]
+name = "verify-quantum-in-lean"
+root = "Main"
