@@ -1,4 +1,4 @@
 import VerifyQuantumInLean
 
 def main : IO Unit :=
-  IO.println s!"Hello, {hello}!"
+  IO.println "verify-quantum-in-lean"

@@ -8,3 +8,8 @@ name = "VerifyQuantumInLean"
 [[lean_exe]]
 name = "verify-quantum-in-lean"
 root = "Main"
+
+[[require]]
+name = "quantumlib"
+git = "https://github.com/inQWIRE/LeanQuantum"
+rev = "main"
